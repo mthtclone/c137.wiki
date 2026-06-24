@@ -1,5 +1,3 @@
-Welcome to the c137 wiki!
-
 # Scope 
 
 This project aims to develop a short atmospheric walking simulator with an estimated playtime of 20–30 minutes. The experience will focus on environmental storytelling, exploration, atmosphere, and immersion combined with some levels of resource management (e.g. puzzle mechanics).
@@ -89,14 +87,16 @@ The final deliverable will be a playable prototype demonstrating a complete begi
 | ----- | :---- | :---- | :---- | ----- | :---- |
 | Shin Thu Nwe | Pyae Pyae Min San |  |  |  |  |
 | Naung Naung Lin |  |  |  |  |  |
-| Khant Zay Yan |  |  |  |  |  |
-| Zwe Myat Htun |  |  |  |  |  |
-|  |  |  |  |  | Min Thiha Tun |
+| Khant Zay Yan |  | Khant Zay Yan* |  |  |  |
+| Zwe Myat Htun* | Zwe Myat Htun |  |  |  |  |
+|  |  |  |  | Min Thiha Tun | Min Thiha Tun* |
 | Thar Linn Htet |  |  |  |  |  |
 | Kaungchan Aung Hein |  |  |  |  |  |
 |  |  |  | Saung Wai Hnin Htet |  |  |
-|  | Shiin Min Eain (Design) |  | Shiin Min Eain |  |  |
+|  | Shiin Min Eain (Design) |  | Shiin Min Eain* |  |  |
 |  |  |  | Arkar Moe Myint |  |  |
+
+`*` designate primary responsible role.
 
 # Technology
 
