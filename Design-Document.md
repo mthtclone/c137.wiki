@@ -21,9 +21,11 @@ The final deliverable will be a playable prototype demonstrating a complete begi
 
 # Concept Art & Visual Design 
 
-![images_1](url)
-![images_2](url)
-![images_3](url)
+![images_1](https://raw.githubusercontent.com/mthtclone/c137/8b146c709bade2ef013c57561c9553cd73f542fa/doc_img/output_53ae569a2e104ade84db47705e2111b1.png)
+
+![images_2](https://raw.githubusercontent.com/mthtclone/c137/8b146c709bade2ef013c57561c9553cd73f542fa/doc_img/output_58e3a82fda5d4c948c0531c92469e3c7.png)
+
+![images_3](https://raw.githubusercontent.com/mthtclone/c137/8b146c709bade2ef013c57561c9553cd73f542fa/doc_img/output_accf282a6e934ad0bfe324a84a8cc94b.png)
 
 # Screens / Game Design (UI/UX) 
 
@@ -31,7 +33,7 @@ The final deliverable will be a playable prototype demonstrating a complete begi
 
 # Gameplay Loops 
 
-![images_5](url)
+![images_5](https://raw.githubusercontent.com/mthtclone/c137/8b146c709bade2ef013c57561c9553cd73f542fa/doc_img/gameplay_loop.png)
 
 1. Players enter a new area and take time to absorb its environment through visual details, ambient sound, music, weather effects, and environmental storytelling and effiectively solving puzzles for progression.  
      
