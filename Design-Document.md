@@ -90,13 +90,10 @@ The final deliverable will be a playable prototype demonstrating a complete begi
 | Shin Thu Nwe | Pyae Pyae Min San |  |  |  |  |
 | Naung Naung Lin |  |  |  |  |  |
 | Khant Zay Yan |  | Khant Zay Yan* |  |  |  |
-| Zwe Myat Htun* | Zwe Myat Htun |  |  |  |  |
 |  |  |  |  | Min Thiha Tun | Min Thiha Tun* |
-| Thar Linn Htet |  |  |  |  |  |
 | Kaungchan Aung Hein |  |  |  |  |  |
 |  |  |  | Saung Wai Hnin Htet |  |  |
 |  | Shiin Min Eain (Design) |  | Shiin Min Eain* |  |  |
-|  |  |  | Arkar Moe Myint |  |  |
 
 `*` designate primary responsible role.
 
