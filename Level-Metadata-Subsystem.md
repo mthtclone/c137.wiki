@@ -385,6 +385,7 @@ with metadata_path.open("r", encoding="utf-8") as file:
 ```
 
 The JSON file is converted into a Python dictionary and stored internally. After successfully loading, the manager returns `True`.
+
 ---
 ### Unloading Metadata
 
