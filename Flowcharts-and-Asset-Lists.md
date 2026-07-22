@@ -1,0 +1,14 @@
+## Gameplay Flowchart
+
+Figma Link: https://www.figma.com/board/Fz1x8X6eryHTlvvPtuM5n3/GAMEPLAY_FLOWCHART?node-id=0-1&t=jterxlFADDGa9p69-1
+
+---
+
+### Assets List
+
+Retro PSX Style Tree Pack: https://elegantcrow.itch.io/psx-retro-style-tree-pack  
+PSX style modular walls & fences: https://valsekamerplant.itch.io/psx-style-walls-fences  
+Horror Texture Pack: https://screamingbrainstudios.itch.io/horror-texture-pack  
+Liminal Horror & Dreamcore Ambient Pack - Post-Dream: https://crowshade.itch.io/liminal-horror-dreamcore-ambient-pack-post-dream  
+1000+ Pixel Art Texture: https://flakdeau19.itch.io/pixel-art-texture-pack-256x256  
+
