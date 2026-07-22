@@ -1,6 +1,6 @@
 ## Gameplay Flowchart
 
-Figma Link: https://www.figma.com/board/Fz1x8X6eryHTlvvPtuM5n3/GAMEPLAY_FLOWCHART?node-id=0-1&t=jterxlFADDGa9p69-1
+[Open Flowchart in Figma](https://www.figma.com/board/Fz1x8X6eryHTlvvPtuM5n3/GAMEPLAY_FLOWCHART?node-id=0-1&t=J9ONsYiVTkUS6a0a-1)
 
 ---
 
