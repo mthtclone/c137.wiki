@@ -1,5 +1,5 @@
 Welcome to the c137 wiki!
 
 [[Design Document]]  
-[[Flowcharts and Asset List]]  
+[[Flowcharts and Assets List]]  
 [[Level Metadata Subsystem]]  
