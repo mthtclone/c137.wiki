@@ -15,6 +15,8 @@ Horror Texture Pack: https://screamingbrainstudios.itch.io/horror-texture-pack
 Object_Interior(Village)_Alpha: https://elbolilloduro.itch.io/objects-interiorvillage-alpha  
 Paquete de modelos psx 3: https://elbolilloduro.itch.io/paquete-de-modelos-psx-3
 
+[Grass Texture prepped by Shin Min Eain (Google Drive)](https://drive.google.com/drive/folders/1Xo9Rq0RpYWERtRI5IQBmd-HojSFXEvHn)
+
 ## Audio
 
 Post-dream: https://crowshade.itch.io/post-dream-music
