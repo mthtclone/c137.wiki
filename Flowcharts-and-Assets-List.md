@@ -11,8 +11,9 @@ Retro PSX Style Tree Pack: https://elegantcrow.itch.io/psx-retro-style-tree-pack
 PSX style modular walls & fences: https://valsekamerplant.itch.io/psx-style-walls-fences  
 Horror Texture Pack: https://screamingbrainstudios.itch.io/horror-texture-pack  
 1000+ Pixel Art Texture: https://flakdeau19.itch.io/pixel-art-texture-pack-256x256  
-PSX Style Cars: https://ggbot.itch.io/psx-style-cars
-Seamless Sky Background: https://screamingbrainstudios.itch.io/seamless-sky-backgrounds
+PSX Style Cars: https://ggbot.itch.io/psx-style-cars  
+Seamless Sky Background: https://screamingbrainstudios.itch.io/seamless-sky-backgrounds  
+45 Tree Silhouettes PNG Transparent Background: https://www.onlygfx.com/45-tree-silhouettes-png-transparent-background/
 
 Object_Interior(Village)_Alpha: https://elbolilloduro.itch.io/objects-interiorvillage-alpha  
 Paquete de modelos psx 3: https://elbolilloduro.itch.io/paquete-de-modelos-psx-3
