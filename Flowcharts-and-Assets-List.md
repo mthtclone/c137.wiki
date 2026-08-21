@@ -18,7 +18,8 @@ Seamless Sky Background: https://screamingbrainstudios.itch.io/seamless-sky-back
 Object_Interior(Village)_Alpha: https://elbolilloduro.itch.io/objects-interiorvillage-alpha  
 Paquete de modelos psx 3: https://elbolilloduro.itch.io/paquete-de-modelos-psx-3
 
-[Grass Texture prepped by Shin Min Eain (Google Drive)](https://drive.google.com/drive/folders/1Xo9Rq0RpYWERtRI5IQBmd-HojSFXEvHn)  
+[Custom Textures prepped by Shin Min Eain (Google Drive) (1)](https://drive.google.com/drive/folders/1Xo9Rq0RpYWERtRI5IQBmd-HojSFXEvHn) 
+[Custom Textures prepped by Shin Min Eain (Google Drive) (2)](https://drive.google.com/drive/folders/1TT6oCPw9RqPBQMyosuW7DFBu3daGjuIe?usp=sharing) 
 [Custom assets (Google Drive)](https://drive.google.com/drive/folders/1Q44rQDevJIvWnCDl7u6gE2PmYjc5HTes?usp=sharing)
 
 ## Audio
