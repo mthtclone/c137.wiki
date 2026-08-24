@@ -51,7 +51,7 @@ Current workaround:
 
 Spawn points may require adjustment depending on level geometry and collision configuration.
 
-## Collision Data Instability After Level Export
+### Collision Data Instability After Level Export
 
 Some collision geometry may stop being detected after modifying and re-exporting the level model from Blender.
 
