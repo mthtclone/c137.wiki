@@ -82,3 +82,61 @@ Blender Screenshots:
 <img width="1200" height="600" alt="Level1" src="https://github.com/user-attachments/assets/77100e43-78f0-4b1e-9816-997223d26742" />
 
 <img width="1200" height="600" alt="Level1_2" src="https://github.com/user-attachments/assets/e66f1215-362d-4e2d-8f99-44b79624f61a" />
+
+
+***
+
+## Setup
+
+Clone this repository first in your directory.
+`git clone https://github.com/mthtclone/c137.git`
+
+Navigate into the project folder.
+`cd c137`
+
+This project uses `python 3.12` specifically so you may want to setup the virtual environment folder targeting that version in the root folder.
+
+Create the `venv` folder with this command:
+```
+python -m venv venv
+```
+
+Activate the `venv` folder. The command may differ depending on the shell you are using. 
+
+Powershell: `venv\Scripts\activate`
+Git Bash: `source venv/Scripts/activate`
+
+On their [Python download page](https://www.python.org/downloads/release/python-3120/), they may make you download `3.12.8` but those are just security fixes and it should work.
+
+Then make sure to check that you have a correct Python version.
+```
+python --version
+```
+
+`pip` version can be the latest and it is fine.
+
+Then, install the dependencies required for the project:
+```
+pip install -r requirements.txt
+```
+
+The model object files are not uploaded together with the repository as it would make the repository bigger. 
+
+In the Google drive, download all the `.fbx` and `.gltb` files and place them at `assets/models/environments`.
+It should look like this in the asset folder.
+
+```
+┗ 📂models
+  ┗ 📂environment
+    ┣ 📜.gitkeep
+    ┣ 📜bush_ye.glb
+    ┣ 📜grass_lump.fbx
+    ┣ 📜in_tree.glb
+    ┣ 📜tree_barrier_group.glb
+    ┣ 📜tree_barrier_short.glb
+    ┗ 📜tree_oak.glb
+```
+
+Then download the map object file from the levels folder, `level_model.gltb` and place the file at the `levels/test-levels`.
+
+Run the program by simply typing `python main.py` from the terminal.
