@@ -137,6 +137,6 @@ It should look like this in the asset folder.
     ┗ 📜tree_oak.glb
 ```
 
-Then download the map object file from the levels folder, `level_model.gltb` and place the file at the `levels/test-levels`.
+Then download the map object file from the levels folder, `level_model.gltb` and `level_metadata.json` and place both files at the `levels/test-levels`.
 
 Run the program by simply typing `python main.py` from the terminal.
