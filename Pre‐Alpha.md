@@ -51,6 +51,30 @@ Current workaround:
 
 Spawn points may require adjustment depending on level geometry and collision configuration.
 
+## Collision Data Instability After Level Export
+
+Some collision geometry may stop being detected after modifying and re-exporting the level model from Blender.
+
+* Player spawn position remains correct.
+* Player may fall through the level after spawning.
+* Ground detection reports no collision hits.
+* Collision debug visualization may show collision objects that do not correspond to working collision surfaces.
+
+The issue appears to originate from the Blender → glTF/GLB → Panda3D asset pipeline.
+
+The current collision loader relies on a specific exported hierarchy structure. After adding or modifying collision meshes, the exported GLB may change the internal node structure, causing some collision geometry to no longer be processed correctly.
+
+```
+COL_Object
+    |
+    GeomNode
+        |
+        CollisionNode
+```
+
+However, exported files may produce different structures that are not currently handled by the collision loader.
+
+This issue may be resolved by 1) direct `CollisionNode` detection, 2) collision-only objects 3) different `glTF` hierarchy layout.
 ***
 
 Blender Screenshots:
