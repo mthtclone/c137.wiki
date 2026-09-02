@@ -109,4 +109,4 @@ The final deliverable will be a playable prototype demonstrating a complete begi
 **Image Editing**: Photoshop  
 **Pixel Art**: Aseprite  
 **3D Modeling**: Blender  
-**Audio Editing: ???**
+**Audio Editing: Bandlab
