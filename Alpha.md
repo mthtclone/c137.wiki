@@ -1,6 +1,6 @@
 This build represents the first playable milestone of the project.
 
-The goal of the pre-alpha release is to demonstrate that the core game framework, level pipeline, and gameplay systems are functional and can work together as a complete prototype.
+The goal of the alpha release is to demonstrate that the core game framework, level pipeline, and gameplay systems are functional and can work together as a complete prototype.
 
 ## Level System
 * Custom level loading system using Panda3D.
