@@ -22,3 +22,5 @@ Refer to this issue for detailed documentation: [# Issue 48](https://github.com/
 Finally, open the generated build folder and run `CophengenTrip.exe` to launch the game. 
 
 2. The walking sound effect has been added, and the playable walking area has been limited for demo purposes. This is due to the engine reaching its limitation when a large number of collision meshes are added to the level file.
+
+3. The level_model.glb/bam has problems with Node attaching the collision mesh and it is weirdly inconsistent.
